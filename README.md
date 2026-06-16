@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Evan]
+# 👋 Hi, I'm Evan
 
 I am a student learning **Cloud Engineering**. !
 
