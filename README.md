@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm [Evan]
 
-<!--
-**ehercules46/ehercules46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a student learning **Cloud Engineering**. !
 
-Here are some ideas to get you started:
+## 🐚 My Current Learning Journey
+- 🐧 Mastering CI/CD Pipelines
+- 📜 Writing python scripts
+- 🐙 Mastering Git & GitHub workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔗 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/evan-escalante-hercules-703805285/)
+
+---
