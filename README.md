@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Evan
 
-I am a student learning **Cloud Engineering**. !
+I am a student learning **Cloud Engineering**.
 
 ## 🐚 My Current Learning Journey
 - 🐧 Mastering CI/CD Pipelines
